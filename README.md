@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mohammad 👋
 
-<!--
-**mohammadmovahhed/mohammadmovahhed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 A passionate software engineering student and developer.  
+🌱 Always learning new technologies and improving my skills.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Connect with me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohammadmovahhed/)  
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/imovahhed)
+
+---
+
+## 📊 GitHub Stats
+![Mohammad's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohammadmovahhed&show_icons=true&theme=tokyonight)
+
+## 📈 Streak Stats
+![GitHub Streak](https://streak-stats.demolab.com?user=mohammadmovahhed&theme=tokyonight)
+
+## 🏆 Top Languages
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadmovahhed&layout=compact&theme=tokyonight)
+
+---
+
+✨ Thanks for visiting my profile!
